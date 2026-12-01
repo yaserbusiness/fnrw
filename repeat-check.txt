@@ -1,0 +1,11 @@
+فحص إضافي بعد إعادة تحميل المشروع المحفوظ:
+RM، calibration=1010 loops/ms، tick=1 ms.
+عند t=11263 ms:
+cars: runs=1779, worst=3, misses=0
+button: runs=1067, worst=6, misses=0
+lights: runs=715, worst=9, misses=0
+report: runs=536, worst=26, misses=178
+
+التشغيل الأول سجل worst=27 للتقرير؛ إعادة التشغيل سجلت 26.
+لا تستبدل هذه الملاحظة قياسات التشغيل الأول في measurements.csv.
+كلا التشغيلين يؤكد الفشل: 26 و27 أكبر من مهلة التقرير 20 ms.

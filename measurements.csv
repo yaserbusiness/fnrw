@@ -1,0 +1,9 @@
+mode,snapshot_ms,task,C_ms,T_ms,priority,runs,worst_ms,misses,calibration_loops_per_ms
+RM,11262,cars,3,6,4,1779,3,0,1000
+RM,11262,button,3,10,3,1067,6,0,1000
+RM,11262,lights,1,15,2,715,9,0,1000
+RM,11262,report,2,20,1,536,27,178,1000
+REVERSE,11263,cars,3,6,1,1779,9,1242,1010
+REVERSE,11263,button,3,10,2,1073,6,0,1010
+REVERSE,11263,lights,1,15,3,715,1,0,1010
+REVERSE,11263,report,2,20,4,539,2,0,1010

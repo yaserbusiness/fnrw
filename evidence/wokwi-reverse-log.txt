@@ -1,0 +1,144 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+FNRW mode=REVERSE tick=1 ms
+calibration: 1010 loops per ms
+---- t = 2624 ms ----
+cars       C= 3 T=  6 prio=1 runs= 339 worst=  9 ms misses=235
+button     C= 3 T= 10 prio=2 runs= 203 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 139 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 104 worst=  2 ms misses=0
+---- t = 4784 ms ----
+cars       C= 3 T=  6 prio=1 runs= 699 worst=  9 ms misses=487
+button     C= 3 T= 10 prio=2 runs= 419 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 283 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 212 worst=  2 ms misses=0
+---- t = 6944 ms ----
+cars       C= 3 T=  6 prio=1 runs=1059 worst=  9 ms misses=739
+button     C= 3 T= 10 prio=2 runs= 635 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 427 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 320 worst=  2 ms misses=0
+---- t = 9104 ms ----
+cars       C= 3 T=  6 prio=1 runs=1419 worst=  9 ms misses=991
+button     C= 3 T= 10 prio=2 runs= 851 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 571 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 428 worst=  2 ms misses=0
+---- t = 11264 ms ----
+cars       C= 3 T=  6 prio=1 runs=1779 worst=  9 ms misses=1243
+button     C= 3 T= 10 prio=2 runs=1073 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 715 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 539 worst=  2 ms misses=0
+---- t = 13424 ms ----
+cars       C= 3 T=  6 prio=1 runs=2139 worst=  9 ms misses=1495
+button     C= 3 T= 10 prio=2 runs=1289 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs= 859 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 647 worst=  2 ms misses=0
+---- t = 15584 ms ----
+cars       C= 3 T=  6 prio=1 runs=2499 worst=  9 ms misses=1747
+button     C= 3 T= 10 prio=2 runs=1505 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1003 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 755 worst=  2 ms misses=0
+---- t = 17744 ms ----
+cars       C= 3 T=  6 prio=1 runs=2859 worst=  9 ms misses=1999
+button     C= 3 T= 10 prio=2 runs=1721 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1147 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 863 worst=  2 ms misses=0
+---- t = 19904 ms ----
+cars       C= 3 T=  6 prio=1 runs=3219 worst=  9 ms misses=2251
+button     C= 3 T= 10 prio=2 runs=1937 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1291 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs= 971 worst=  2 ms misses=0
+---- t = 22064 ms ----
+cars       C= 3 T=  6 prio=1 runs=3579 worst=  9 ms misses=2503
+button     C= 3 T= 10 prio=2 runs=2153 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1435 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1079 worst=  2 ms misses=0
+---- t = 24224 ms ----
+cars       C= 3 T=  6 prio=1 runs=3939 worst=  9 ms misses=2755
+button     C= 3 T= 10 prio=2 runs=2369 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1579 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1187 worst=  2 ms misses=0
+---- t = 26384 ms ----
+cars       C= 3 T=  6 prio=1 runs=4299 worst=  9 ms misses=3007
+button     C= 3 T= 10 prio=2 runs=2585 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1723 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1295 worst=  2 ms misses=0
+---- t = 28544 ms ----
+cars       C= 3 T=  6 prio=1 runs=4659 worst=  9 ms misses=3259
+button     C= 3 T= 10 prio=2 runs=2801 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=1867 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1403 worst=  2 ms misses=0
+---- t = 30704 ms ----
+cars       C= 3 T=  6 prio=1 runs=5019 worst=  9 ms misses=3511
+button     C= 3 T= 10 prio=2 runs=3017 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2011 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1511 worst=  2 ms misses=0
+---- t = 32864 ms ----
+cars       C= 3 T=  6 prio=1 runs=5379 worst=  9 ms misses=3763
+button     C= 3 T= 10 prio=2 runs=3233 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2155 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1619 worst=  2 ms misses=0
+---- t = 35024 ms ----
+cars       C= 3 T=  6 prio=1 runs=5739 worst=  9 ms misses=4015
+button     C= 3 T= 10 prio=2 runs=3449 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2299 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1727 worst=  2 ms misses=0
+---- t = 37184 ms ----
+cars       C= 3 T=  6 prio=1 runs=6099 worst=  9 ms misses=4267
+button     C= 3 T= 10 prio=2 runs=3665 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2443 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1835 worst=  2 ms misses=0
+---- t = 39344 ms ----
+cars       C= 3 T=  6 prio=1 runs=6459 worst=  9 ms misses=4519
+button     C= 3 T= 10 prio=2 runs=3881 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2587 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=1943 worst=  2 ms misses=0
+---- t = 41504 ms ----
+cars       C= 3 T=  6 prio=1 runs=6819 worst=  9 ms misses=4771
+button     C= 3 T= 10 prio=2 runs=4097 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2731 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2051 worst=  2 ms misses=0
+---- t = 43664 ms ----
+cars       C= 3 T=  6 prio=1 runs=7179 worst=  9 ms misses=5023
+button     C= 3 T= 10 prio=2 runs=4313 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=2875 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2159 worst=  2 ms misses=0
+---- t = 45824 ms ----
+cars       C= 3 T=  6 prio=1 runs=7539 worst=  9 ms misses=5275
+button     C= 3 T= 10 prio=2 runs=4529 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3019 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2267 worst=  2 ms misses=0
+---- t = 47984 ms ----
+cars       C= 3 T=  6 prio=1 runs=7899 worst=  9 ms misses=5527
+button     C= 3 T= 10 prio=2 runs=4745 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3163 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2375 worst=  2 ms misses=0
+---- t = 50144 ms ----
+cars       C= 3 T=  6 prio=1 runs=8259 worst=  9 ms misses=5779
+button     C= 3 T= 10 prio=2 runs=4961 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3307 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2483 worst=  2 ms misses=0
+---- t = 52304 ms ----
+cars       C= 3 T=  6 prio=1 runs=8619 worst=  9 ms misses=6031
+button     C= 3 T= 10 prio=2 runs=5177 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3451 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2591 worst=  2 ms misses=0
+---- t = 54464 ms ----
+cars       C= 3 T=  6 prio=1 runs=8979 worst=  9 ms misses=6283
+button     C= 3 T= 10 prio=2 runs=5393 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3595 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2699 worst=  2 ms misses=0
+---- t = 56624 ms ----
+cars       C= 3 T=  6 prio=1 runs=9339 worst=  9 ms misses=6535
+button     C= 3 T= 10 prio=2 runs=5609 worst=  6 ms misses=0
+lights     C= 1 T= 15 prio=3 runs=3739 worst=  1 ms misses=0
+report     C= 2 T= 20 prio=4 runs=2807 worst=  2 ms misses=0
+---- t = 58784 ms ----
